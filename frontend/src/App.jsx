@@ -17,6 +17,7 @@ import SubscriptionTerms from './pages/SubscriptionTerms';
 import TermsOfService from './pages/TermsOfService';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import { Dumbbell, Menu, X, Flame, Check, ChevronRight, ChevronDown, ChevronLeft } from 'lucide-react';
+import logoImg from './main-img/logo.svg';
 
 const languages = [
   { code: 'en', label: 'English' },
@@ -60,7 +61,7 @@ function Navbar() {
         
         {/* Brand Logo matching the screenshots exactly */}
         <Link to="/" className="flex items-center select-none">
-          <img src="/src/main-img/logo.svg" alt="MadMuscles Logo" className="h-8 w-auto" />
+          <img src={logoImg} alt="MadMuscles Logo" className="h-8 w-auto" />
         </Link>
 
         {/* Right side controls matching screenshots */}
