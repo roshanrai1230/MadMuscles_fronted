@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #FF5A25;
+  --color-brand-orange-hover: #FF703F;
+  --color-neutral-dark: #0A0B0D;
+  --color-neutral-card: #121316;
+  --color-neutral-border: #1E2025;
+}
+
+/* Custom CSS utilities and scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0b0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e2025;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF5A25;
+}
+
+/* Custom glow animations and keyframes */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(255, 90, 37, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(255, 90, 37, 0.4);
+  }
+}
+
+.neon-glow {
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
+.glass-card {
+  background: rgba(20, 20, 20, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card-hover:hover {
+  border-color: rgba(255, 90, 37, 0.2);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
